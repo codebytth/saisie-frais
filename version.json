@@ -1,10 +1,10 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "date": "2026-12-25",
   "fichier": "Saisir mes frais.html",
-  "taille": 608777,
-  "sha256": "0c087d0e6dabd67806a2c261d9330fa6ac20218613ab466d955c26714cf7a741",
+  "taille": 608871,
+  "sha256": "8423a59cea7fb3e1b127c20b85bc9ad5f80b816839baa5c12536a62674b90bb0",
   "nouveautes": [
-    "Rien ne change dans votre outil : seul celui de la secrétaire évolue."
+    "Certains libellés ont été revus pour être plus clairs."
   ]
 }
