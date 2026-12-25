@@ -1,12 +1,10 @@
 {
-  "version": "0.7.0",
-  "date": "2026-12-24",
+  "version": "0.7.1",
+  "date": "2026-12-25",
   "fichier": "Saisir mes frais.html",
-  "taille": 608608,
-  "sha256": "1e43e45c9fe3d11355f54c4962ae55d311c0254dcc3a607e13cc37e2cc0322d7",
+  "taille": 608777,
+  "sha256": "0c087d0e6dabd67806a2c261d9330fa6ac20218613ab466d955c26714cf7a741",
   "nouveautes": [
-    "L’outil vous prévient quand une nouvelle version existe, et l’installe quand vous cliquez sur « Mettre à jour ».",
-    "Un lien, en bas de la page, permet de signaler un problème ou de proposer une idée.",
-    "Première version disponible sur la page de téléchargement."
+    "Rien ne change dans votre outil : seul celui de la secrétaire évolue."
   ]
 }
