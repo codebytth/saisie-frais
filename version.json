@@ -1,10 +1,42 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "date": "2026-12-25",
   "fichier": "Saisir mes frais.html",
-  "taille": 608871,
-  "sha256": "8423a59cea7fb3e1b127c20b85bc9ad5f80b816839baa5c12536a62674b90bb0",
+  "taille": 609961,
+  "sha256": "2a40636f939bf5d2f36b676e62ce27258fb49670bda7f084f9565ce06d48858f",
   "nouveautes": [
-    "Certains libellés ont été revus pour être plus clairs."
+    "L’annonce d’une nouvelle version donne tous les changements depuis la vôtre."
+  ],
+  "historique": [
+    {
+      "version": "0.7.3",
+      "nouveautes": [
+        "L’annonce d’une nouvelle version donne tous les changements depuis la vôtre."
+      ]
+    },
+    {
+      "version": "0.7.2",
+      "nouveautes": [
+        "Certains libellés ont été revus pour être plus clairs."
+      ]
+    },
+    {
+      "version": "0.7.1",
+      "nouveautes": []
+    },
+    {
+      "version": "0.7.0",
+      "nouveautes": [
+        "L’outil vous prévient quand une nouvelle version existe, et l’installe quand vous cliquez sur « Mettre à jour ».",
+        "Un lien, en bas de la page, permet de signaler un problème ou de proposer une idée.",
+        "Première version disponible sur la page de téléchargement."
+      ]
+    },
+    {
+      "version": "0.6.1",
+      "nouveautes": [
+        "Première version livrée depuis GitHub."
+      ]
+    }
   ]
 }
