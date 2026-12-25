@@ -1,13 +1,17 @@
 {
-  "version": "0.7.3",
+  "version": "0.7.4",
   "date": "2026-12-25",
   "fichier": "Saisir mes frais.html",
   "taille": 609961,
-  "sha256": "2a40636f939bf5d2f36b676e62ce27258fb49670bda7f084f9565ce06d48858f",
+  "sha256": "1fe35355ef9c355ef9b83ec5e09a6a804612d92362213678990175bf0282103a",
   "nouveautes": [
-    "L’annonce d’une nouvelle version donne tous les changements depuis la vôtre."
+    "Aucun changement."
   ],
   "historique": [
+    {
+      "version": "0.7.4",
+      "nouveautes": []
+    },
     {
       "version": "0.7.3",
       "nouveautes": [
