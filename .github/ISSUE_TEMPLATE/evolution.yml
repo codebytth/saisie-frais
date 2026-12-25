@@ -1,0 +1,24 @@
+name: Proposer une évolution
+description: Une idée pour améliorer l'outil de saisie.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **Ce signalement sera visible de tous.** N'y mettez ni nom, ni adresse, ni RIB, ni capture d'écran qui en montre.
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Qu'aimeriez-vous pouvoir faire ?
+      description: Décrivez le besoin plutôt que la solution, avec un exemple si possible.
+    validations:
+      required: true
+  - type: textarea
+    id: aujourdhui
+    attributes:
+      label: Comment faites-vous aujourd'hui ?
+  - type: input
+    id: version
+    attributes:
+      label: Version de l'outil
+      description: Elle est écrite sous le titre.

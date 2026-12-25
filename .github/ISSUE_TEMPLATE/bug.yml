@@ -1,0 +1,41 @@
+name: Signaler un problème
+description: Quelque chose ne marche pas, ou pas comme prévu.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ **Ce signalement sera visible de tous.** N'y mettez ni nom, ni adresse, ni RIB, ni capture d'écran qui en montre, ni fichier de demande ou de copie.
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Que se passe-t-il ?
+      description: Dites aussi ce que vous attendiez. Recopiez le message affiché, s'il y en a un.
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Que faisiez-vous juste avant ?
+      placeholder: |
+        1. J'ai cliqué sur « Nouveau trajet »
+        2. …
+  - type: input
+    id: version
+    attributes:
+      label: Version de l'outil
+      description: Elle est écrite sous le titre.
+    validations:
+      required: true
+  - type: input
+    id: navigateur
+    attributes:
+      label: Navigateur
+      placeholder: Edge, Chrome, Firefox…
+  - type: checkboxes
+    id: confidentialite
+    attributes:
+      label: Données personnelles
+      options:
+        - label: Ce signalement ne contient aucune donnée personnelle.
+          required: true
