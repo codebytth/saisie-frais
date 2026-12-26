@@ -1,13 +1,17 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "date": "2026-12-26",
   "fichier": "Saisir mes frais.html",
   "taille": 610079,
-  "sha256": "60200043cae2b96524440bffe5683348c734fb58a39fa940e7a112430e01db79",
+  "sha256": "74e5684e8d1cc93a9c1dcf249c194ffd6514f1777958777b6f97e8697820f4fe",
   "nouveautes": [
-    "Deux nouveaux moyens de transport au choix : « Covoituré (passager) » et « Autre mode de transport ». Vous pouvez y ajouter vos repas et vos autres frais."
+    "Aucun changement."
   ],
   "historique": [
+    {
+      "version": "0.7.6",
+      "nouveautes": []
+    },
     {
       "version": "0.7.5",
       "nouveautes": [
